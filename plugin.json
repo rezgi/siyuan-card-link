@@ -1,0 +1,20 @@
+{
+    "name": "siyuan-plugin-card-link",
+    "author": "zuoez02",
+    "url": "https://github.com/zuoez02/siyuan-plugin-card-link",
+    "version": "0.3.0",
+    "minAppVersion": "3.0.0",
+    "backends": ["windows", "linux", "darwin"],
+    "frontends": ["desktop", "desktop-window", "browser-desktop"],
+    "displayName": {
+        "default": "Card Link",
+        "zh_CN": "卡片链接"
+    },
+    "description": {
+        "default": "Insert rich link preview cards from any URL",
+        "zh_CN": "从任意URL插入富链接预览卡片"
+    },
+    "readme": {
+        "default": "README.md"
+    }
+}

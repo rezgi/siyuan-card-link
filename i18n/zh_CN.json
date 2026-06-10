@@ -1,0 +1,6 @@
+{
+    "insertTitle": "插入卡片链接",
+    "cancel": "取消",
+    "save": "插入",
+    "fetchFailed": "无法获取页面元数据，已插入简化卡片"
+}

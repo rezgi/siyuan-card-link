@@ -1,0 +1,6 @@
+{
+    "insertTitle": "Insert Card Link",
+    "cancel": "Cancel",
+    "save": "Insert",
+    "fetchFailed": "Couldn't fetch page metadata, inserted a minimal card"
+}
